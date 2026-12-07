@@ -1,35 +1,44 @@
-# 💫 ABOUT ME:
-Passionate about software development and exploring new technologies.
-[VIEW MY PORTFOLIO](https://S00M4R.github.io/terminal-portfolio/)
+## Selected work
 
-## 🌐 SOCIALS:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/muhammed_soomar) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammed-soomar-6916272b7) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:soomar.m3@gmail.com) 
+<div align="center">
 
-## 💻 TECH STACK:
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img align="left" alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-<img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-<img align="left" alt="PHP" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-<img align="left" alt="React Native" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="PostgreSQL" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="MySQL" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-<img align="left" alt="SQLite" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" />
-<img align="left" alt="WordPress" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" />
-<img align="left" alt="Docker" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img align="left" alt="Flutter" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" />
-<img align="left" alt="MongoDB" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" />
-<br />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=s00m4r&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83866662%3Fu%3Daa0882c0fbf8fea29288723f4b008c327299eed6%26v%3D4" alt="s00m4r hero visual" />
+</p>
 
-## 📊 GITHUB STATS:
-![](https://github-readme-stats.vercel.app/api?username=S00M4R&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=S00M4R&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=S00M4R&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p><b>Freelance developer or consultant</b></p>
 
----
-[![](https://visitcount.itsvg.in/api?id=S00M4R&icon=0&color=0)](https://visitcount.itsvg.in)
+</div>
 
+## The idea behind the work
+
+> Building useful things and learning in public.
+
+- 📍 Based in **SOUTH AFRICA**
+- 🌐 [Website](https://shopmoor.co.za)
+- 👥 **2** followers · **3** following
+
+*Small, useful work over vague claims.*
+
+## Case studies
+
+<table>
+<tr><td width="32%"><b><a href="https://github.com/S00M4R/StudySpaceFinder-v2">StudySpaceFinder-v2</a></b></td><td>Public Real-time campus study-space availability app (React Native, Expo, Supabase)<br/><sub>TypeScript · 1 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/S00M4R/CARBON-FOOTPRINT-CALCULATOR---ORGANIC-MOOR">CARBON-FOOTPRINT-CALCULATOR---ORGANIC-MOOR</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Pascal · 1 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/S00M4R/pinpoint-share">pinpoint-share</a></b></td><td>A selected project from this GitHub profile.<br/><sub>HTML · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/S00M4R/neetcode-submissions">neetcode-submissions</a></b></td><td>My NeetCode.io problem submissions<br/><sub>Python · 0 stars</sub></td></tr>
+</table>
+
+## Creative toolkit
+
+`Pascal` ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) `Hack` ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+## Make something memorable
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=s00m4r&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83866662%3Fu%3Daa0882c0fbf8fea29288723f4b008c327299eed6%26v%3D4" alt="s00m4r social visual" />
+</p>
+
+<a href="https://github.com/s00m4r">GitHub</a> · <a href="https://shopmoor.co.za">Website</a>
+
+<p align="center"><sub>MUHAMMED SOOMAR · Creative portfolio generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
