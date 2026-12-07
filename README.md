@@ -1,38 +1,56 @@
-<div align="center">
+## Delivery pipeline
 
-<!-- Replace PFP_IMAGE_URL with a direct link to your profile picture (e.g., https://github.com/s00m4r.png or ./assets/pfp.png) -->
-<img src="PFP_IMAGE_URL" alt="MUHAMMED SOOMAR" width="96" height="96" style="border-radius: 50%;" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=s00m4r&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83866662%3Fu%3Daa0882c0fbf8fea29288723f4b008c327299eed6%26v%3D4" alt="s00m4r hero visual" />
+</p>
 
-<br />
-<br />
+**MUHAMMED SOOMAR** · Frontend or full-stack engineer
 
-<!-- Replace GITSKINS_CARD_URL with your generated GitSkins image/SVG URL -->
-<img src="GITSKINS_CARD_URL" alt="MUHAMMED SOOMAR — @s00m4r" width="100%" />
+## Operating principles
 
-</div>
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = SOUTH AFRICA
+PUBLIC_REPOS = 10
+COMMUNITY   = 2 followers</code></pre>
 
-<br />
+Building useful things and learning in public.
 
-### About Me
+## Uptime in motion
 
-Final-year Software Engineering student at Eduvos and builder in South Africa. I focus on full-stack web and mobile apps, practical e-commerce and logistics integrations, and breaking down algorithms from first principles.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=s00m4r&theme=github-dark" alt="s00m4r contribution activity" />
+</p>
 
-* **Core Stack:** TypeScript / JavaScript, React Native (Expo), Python (FastAPI), PHP, SQLite / PostgreSQL (Supabase)
-* **Commerce & APIs:** WooCommerce, Yoco, PayFast, BobGo, The Courier Guy, PUDO, Fincon REST API
-* **Interests:** 6-a-side astro football, custom 3D printing, PC builds, and retro hardware
+## Service signals
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=s00m4r&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83866662%3Fu%3Daa0882c0fbf8fea29288723f4b008c327299eed6%26v%3D4" alt="s00m4r stats visual" />
+</p>
 
-### Featured Projects
+<p><code>49 contributions</code> · <code>2 day streak</code></p>
 
-* **StudySpaceFinder:** React Native and Expo prototype for crowdsourced real-time campus study space visibility.
-* **Astro Soccer App:** Mobile app built with Expo, Supabase, and Resend for organizing weekly games and balanced teams.
-* **Vula Market:** C2C marketplace MVP built with PHP and SQLite with escrow payments and courier shipping.
-* **Shop Moor:** E-commerce operations (`shopmoor.co.za`) with custom WooCommerce, courier, and accounting integrations.
+## Infrastructure shipped
 
----
+- **[StudySpaceFinder-v2](https://github.com/S00M4R/StudySpaceFinder-v2)** — Public Real-time campus study-space availability app (React Native, Expo, Supabase) · ⭐ 1
+- **[CARBON-FOOTPRINT-CALCULATOR---ORGANIC-MOOR](https://github.com/S00M4R/CARBON-FOOTPRINT-CALCULATOR---ORGANIC-MOOR)** — Featured public work · ⭐ 1
+- **[pinpoint-share](https://github.com/S00M4R/pinpoint-share)** — Featured public work · ⭐ 0
+- **[neetcode-submissions](https://github.com/S00M4R/neetcode-submissions)** — My NeetCode.io problem submissions · ⭐ 0
+- **[app-client](https://github.com/S00M4R/app-client)** — Featured public work · ⭐ 0
+- **[S00M4R](https://github.com/S00M4R/S00M4R)** — Featured public work · ⭐ 0
 
-### Links
+## Platform toolkit
 
-* **GitHub:** [@s00m4r](https://github.com/s00m4r)
-* **Storefront:** [shopmoor.co.za](https://shopmoor.co.za)
+<p><code>s00m4r@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=s00m4r&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83866662%3Fu%3Daa0882c0fbf8fea29288723f4b008c327299eed6%26v%3D4" alt="s00m4r stack visual" />
+</p>
+
+## Keep it moving
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=s00m4r&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83866662%3Fu%3Daa0882c0fbf8fea29288723f4b008c327299eed6%26v%3D4" alt="s00m4r social visual" />
+</p>
+
+<a href="https://github.com/s00m4r">GitHub</a> · <a href="https://shopmoor.co.za">Website</a>
+
