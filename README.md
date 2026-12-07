@@ -41,4 +41,4 @@
 
 <a href="https://github.com/s00m4r">GitHub</a> · <a href="https://shopmoor.co.za">Website</a>
 
-<p align="center"><sub>MUHAMMED SOOMAR · Creative portfolio generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+
